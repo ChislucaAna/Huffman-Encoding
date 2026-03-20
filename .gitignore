@@ -1,0 +1,53 @@
+# Build directories
+build/
+bin/
+
+# Compiled objects
+*.o
+*.obj
+*.out
+
+# Executables
+encode
+decode
+*.exe
+*.app
+
+# Static / dynamic libraries
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+makedep*
+libtool
+aclocal.m4
+m4/
+autom4te.cache/
+
+# Temporary/editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains / CLion
+.idea/
+
+# Logs
+*.log
+
+# Test outputs / generated compressed files
+*.huff
+*.decoded
