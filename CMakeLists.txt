@@ -3,7 +3,8 @@ project(HuffmanEncoding)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(HuffmanEncoding main.cpp
+set(COMMON_HEADERS
+        include/decode.h
         include/encode.h
         include/node.h
         include/pq.h
@@ -12,15 +13,31 @@ add_executable(HuffmanEncoding main.cpp
         include/huffman.h
         include/defines.h
         include/header.h
+        include/code.h
+)
+
+set(COMMON_SOURCES
         src/node.cpp
         src/pq.cpp
         src/stack.cpp
         src/code.cpp
         src/io.cpp
         src/huffman.cpp
-        src/encode.cpp
-        src/decode.cpp
-        include/code.h
 )
 
-target_include_directories(HuffmanEncoding PRIVATE include)
+add_executable(encode
+        encode_main.cpp
+        src/encode.cpp
+        ${COMMON_HEADERS}
+        ${COMMON_SOURCES}
+)
+
+add_executable(decode
+        decode_main.cpp
+        src/decode.cpp
+        ${COMMON_HEADERS}
+        ${COMMON_SOURCES}
+)
+
+target_include_directories(encode PRIVATE include)
+target_include_directories(decode PRIVATE include)

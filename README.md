@@ -1,0 +1,1 @@
+.\cmake-build-debug\encode.exe -i data_sets/data.txt -o data_sets/compressed.huff
