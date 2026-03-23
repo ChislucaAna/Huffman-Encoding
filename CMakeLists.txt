@@ -4,6 +4,7 @@ project(HuffmanEncoding)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(HuffmanEncoding main.cpp
+        include/encode.h
         include/node.h
         include/pq.h
         include/stack.h
@@ -19,4 +20,7 @@ add_executable(HuffmanEncoding main.cpp
         src/huffman.cpp
         src/encode.cpp
         src/decode.cpp
+        include/code.h
 )
+
+target_include_directories(HuffmanEncoding PRIVATE include)

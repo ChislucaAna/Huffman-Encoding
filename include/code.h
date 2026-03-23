@@ -1,0 +1,8 @@
+//
+// Created by Ana on 3/23/2026.
+//
+
+#ifndef HUFFMANENCODING_CODE_H
+#define HUFFMANENCODING_CODE_H
+
+#endif //HUFFMANENCODING_CODE_H
