@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Program Files/JetBrains//**)",
+      "Read(//c/Program Files/CMake/**)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft Visual Studio//**)",
+      "Read(//c/msys64/mingw64/bin/**)",
+      "Read(//c/msys64/usr/bin/**)",
+      "Bash('/c/Program Files/JetBrains/CLion 2025.3.3/bin/mingw/bin/g++.exe' -std=c++20 -IC:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/include C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/src/node.cpp -o /tmp/test_node.o -c)",
+      "Bash(echo \"node exit: $?\")",
+      "Bash('/c/Program Files/JetBrains/CLion 2025.3.3/bin/mingw/bin/g++.exe' -std=c++20 -IC:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/include C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/src/pq.cpp -o /tmp/test_pq.o -c)",
+      "Bash(echo \"pq exit: $?\")",
+      "Bash('/c/Program Files/JetBrains/CLion 2025.3.3/bin/mingw/bin/g++.exe' -std=c++20 -IC:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/include C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/HuffmanEncoding/src/code.cpp -o /tmp/test_code.o -c)",
+      "Bash(echo \"EXIT:$?\")",
+      "Read(//tmp/**)",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(echo \"DONE:$?\")"
+    ]
+  }
+}
